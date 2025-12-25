@@ -1,0 +1,17 @@
+:root{
+  --bg:#f5f7fb;
+  --nav:#2c3e50;
+  --accent:#1abc9c;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;background:var(--bg);color:#222;margin:0}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:var(--nav);color:white}
+.navbar .brand{color:white;text-decoration:none;font-weight:700}
+.nav-links a{color:white;text-decoration:none;margin-left:16px}
+.container{max-width:900px;margin:28px auto;padding:20px;background:white;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,0.06)}
+h1{color:var(--nav)}
+.footer{text-align:center;padding:14px;color:var(--muted)}
+.contact-form input,.contact-form textarea{width:100%;padding:8px;margin:6px 0;border:1px solid #ddd;border-radius:4px}
+.contact-form button{background:var(--accent);color:white;border:none;padding:10px 14px;border-radius:6px;cursor:pointer}
+.closed{text-align:center}

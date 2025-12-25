@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title><%= title %> - Working Hours Site</title>
+    <link rel="stylesheet" href="/public/css/style.css">
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="/" class="brand">WorkingHours</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/services">Our Services</a>
+        <a href="/contact">Contact us</a>
+      </div>
+    </nav>
+
+    <main class="container">
+      <%- body %>
+    </main>
+
+    <footer class="footer">&copy; <%= new Date().getFullYear() %> WorkingHours</footer>
+  </body>
+</html>
